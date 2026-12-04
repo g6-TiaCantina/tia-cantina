@@ -1,0 +1,262 @@
+.funcionario-container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.funcionario-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 20px 4%;
+    margin: 0;
+    background: #ffffff;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.06);
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-titulo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.logo-titulo h1 {
+    color: #b83d36;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.logo-titulo p {
+    color: #555;
+    font-size: 15px;
+}
+
+.btn-sair {
+    text-decoration: none;
+    background: #b83d36;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.btn-sair:hover {
+    background: #cf3f37;
+}
+
+/* =====================================
+   BOAS-VINDAS
+===================================== */
+
+.boas-vindas,
+.gerenciamento {
+    width: 92%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.funcionario-container > .boas-vindas {
+    background: #fce5df;
+    padding: 28px;
+    border-radius: 30px;
+    margin-bottom: 28px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.boas-vindas {
+    margin-top: 35px;
+    margin-bottom: 75px;
+}
+
+.boas-vindas h2 {
+    color: #b83d36;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.boas-vindas p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* =====================================
+   GERENCIAMENTO
+===================================== */
+
+.gerenciamento h2 {
+    font-size: 25px;
+    color: #333;
+    margin-bottom: 45px;
+}
+
+.gerenciamento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.gerenciamento-card {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #f1e4dc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.gerenciamento-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.gerenciamento-card h3 {
+    color: #b83d36;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.gerenciamento-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .gerenciamento-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 700px) {
+
+    /* Container sem afastamento do topo */
+
+    .funcionario-container {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Cabeçalho colado na parte superior */
+
+    .funcionario-header {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin: 0;
+        padding: 20px 4%;
+    }
+
+    .logo-titulo {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .logo-titulo img {
+        width: 60px;
+        height: 60px;
+        flex-shrink: 0;
+    }
+
+    .logo-titulo h1 {
+        font-size: 23px;
+    }
+
+    .btn-sair {
+        width: auto;
+        flex-shrink: 0;
+        text-align: center;
+        padding: 10px 18px;
+    }
+
+    /* Boas-vindas */
+
+    .boas-vindas {
+        margin-bottom: 50px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 23px;
+    }
+
+    /* Gerenciamento */
+
+    .gerenciamento h2 {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    .gerenciamento-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .gerenciamento-card {
+        padding: 25px;
+    }
+
+}
+
+/* =====================================
+   CELULARES ESTREITOS
+===================================== */
+
+@media (max-width: 450px) {
+
+    .logo-titulo {
+        gap: 10px;
+    }
+
+    .logo-titulo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-titulo h1 {
+        font-size: 21px;
+    }
+
+    .logo-titulo p {
+        font-size: 13px;
+    }
+
+    .btn-sair {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 21px;
+    }
+
+}

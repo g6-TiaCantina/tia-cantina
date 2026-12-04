@@ -1,0 +1,479 @@
+.pagina-pedidos {
+    width: 92%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.cabecalho-pedidos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.cabecalho-pedidos h1 {
+    color: #b83d36;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.cabecalho-pedidos p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =====================================
+   FILTRO DE PEDIDOS
+===================================== */
+
+.filtros-pedidos {
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+.filtros-pedidos form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.campo-busca {
+    flex: 1;
+    min-width: 200px;
+}
+
+.campo-busca input,
+.campo-filtro select {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: #fff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo-busca input:focus,
+.campo-filtro select:focus {
+    border-color: #cf3f37;
+    box-shadow: 0 0 0 3px rgba(207, 63, 55, .1);
+}
+
+.campo-filtro {
+    flex: 1;
+    min-width: 200px;
+}
+
+.cabecalho-titulo {
+    flex: 1;
+}
+
+/* =====================================
+   BOTÃO VOLTAR NO CELULAR
+===================================== */
+
+@media (max-width: 450px) {
+
+    .pedidos-botao-voltar {
+        width: 100%;
+    }
+
+}
+
+.filtros-pedidos button,
+.form-atualizar-pedido button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+    background: #cf3f37;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.filtros-pedidos button:hover,
+.form-atualizar-pedido button:hover {
+    background: #b83d36;
+}
+
+.limpar-filtros {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 18px;
+    border-radius: 25px;
+    background: #fce5df;
+    color: #b83d36;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.limpar-filtros:hover {
+    background: #f5d4cb;
+}
+
+/* =====================================
+   CONTADOR DE PEDIDOS
+===================================== */
+
+.contador-pedidos {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* =====================================
+   LISTAGEM DE PEDIDOS
+===================================== */
+
+.lista-pedidos {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* =====================================
+   PEDIDO VAZIO
+===================================== */
+
+.nenhum-pedido {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+/* =====================================
+   CARTÃO DO PEDIDO
+===================================== */
+
+.pedido-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    transition: .3s;
+}
+
+.pedido-card:hover {
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.10);
+}
+
+/* =====================================
+   DESTAQUE PARA PEDIDO RECEBIDO
+===================================== */
+
+.pedido-atencao {
+    border: 2px solid #e6a23c;
+    background: #fffaf0;
+}
+
+/* =====================================
+   TOPO DO PEDIDO
+===================================== */
+
+.pedido-cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.pedido-cabecalho h2 {
+    color: #b83d36;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.pedido-cabecalho p {
+    color: #2b2a2a;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =====================================
+   STATUS DOS PEDIDOS
+===================================== */
+
+.pedido-status {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Aguardando pagamento */
+
+.pedido-card.aguardando-pagamento .pedido-status {
+    background: #fff0d9;
+    color: #a66b16;
+}
+
+/* Recebido */
+
+.pedido-card.recebido .pedido-status {
+    background: #e5efff;
+    color: #3565a5;
+}
+
+/* Em preparação */
+
+.pedido-card.em-preparacao .pedido-status {
+    background: #fff0e4;
+    color: #a45b28;
+}
+
+/* Pronto para retirada */
+
+.pedido-card.pronto-retirada .pedido-status {
+    background: #f0e7ff;
+    color: #7046a5;
+}
+
+/* Entregue */
+
+.pedido-card.entregue .pedido-status {
+    background: #e7f5eb;
+    color: #287a42;
+}
+
+/* Cancelado */
+
+.pedido-card.cancelado .pedido-status {
+    background: #fde9e7;
+    color: #b83d36;
+}
+
+/* =====================================
+   INFORMAÇÕES DO PEDIDO
+===================================== */
+
+.pedido-informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.pedido-informacoes p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.pedido-informacoes strong {
+    color: #333;
+}
+
+/* =====================================
+   ATUALIZAÇÃO DE STATUS
+===================================== */
+
+.form-atualizar-pedido {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 20px;
+}
+
+.form-atualizar-pedido button {
+    min-height: 43px;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .pagina-pedidos {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .filtros-pedidos {
+        padding: 20px;
+    }
+
+    .pedido-card {
+        padding: 20px;
+    }
+
+    .pedido-cabecalho {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-atualizar-pedido {
+        justify-content: stretch;
+    }
+
+    .form-atualizar-pedido button {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 450px) {
+
+    .pagina-pedidos {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .cabecalho-pedidos h1 {
+        font-size: 22px;
+    }
+
+    .cabecalho-pedidos {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .filtros-pedidos {
+        padding: 17px;
+    }
+
+    .filtros-pedidos form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .campo-busca,
+    .campo-filtro {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .filtros-pedidos button,
+    .limpar-filtros {
+        width: 100%;
+    }
+
+    .pedido-card {
+        padding: 17px;
+    }
+
+    .pedido-cabecalho h2 {
+        font-size: 17px;
+    }
+
+    .pedido-status {
+        max-width: 100%;
+    }
+
+    .pedido-informacoes p {
+        font-size: 13px;
+    }
+
+    .form-atualizar-pedido button {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   AJUSTE DO CABEÇALHO NO CELULAR
+===================================== */
+
+@media (max-width: 450px) {
+
+    .pagina-pedidos {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+    }
+
+    .cabecalho-pedidos {
+        width: 100%;
+        margin: 0 0 25px;
+        padding: 15px 4%;
+        background: #ffffff;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
+
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .cabecalho-titulo {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .cabecalho-pedidos h1 {
+        font-size: 21px;
+        margin-bottom: 5px;
+    }
+
+    .cabecalho-pedidos p {
+        font-size: 12px;
+    }
+
+    .cabecalho-pedidos .botao-sair,
+    .cabecalho-pedidos .botao-voltar-padrao,
+    .cabecalho-pedidos .pedidos-botao-voltar {
+        width: auto;
+        flex-shrink: 0;
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .filtros-pedidos {
+        margin-left: 4%;
+        margin-right: 4%;
+    }
+
+    .contador-pedidos,
+    .lista-pedidos {
+        margin-left: 4%;
+        margin-right: 4%;
+    }
+
+}

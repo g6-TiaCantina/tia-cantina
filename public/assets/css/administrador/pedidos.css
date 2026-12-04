@@ -1,0 +1,453 @@
+.pedidos-filtros {
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+.pedidos-filtros form {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.pedidos-filtros label {
+    width: 100%;
+    color: #444;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.pedidos-filtros select {
+    flex: 1;
+    min-width: 200px;
+    min-height: 43px;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: #fff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.pedidos-filtros select:focus {
+    border-color: #cf3f37;
+    box-shadow: 0 0 0 3px rgba(207, 63, 55, .1);
+}
+
+/* =====================================
+   BOTÕES
+===================================== */
+
+.pedidos-botao {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+    background: #cf3f37;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.pedidos-botao:hover {
+    background: #b83d36;
+}
+
+.pedidos-botao-secundario {
+    background: #fce5df;
+    color: #b83d36;
+}
+
+.pedidos-botao-secundario:hover {
+    background: #f5d4cb;
+}
+
+/* =====================================
+   LISTAGEM DE PEDIDOS
+===================================== */
+
+.pedidos-listagem > h2 {
+    color: #cf3f37;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   PEDIDO VAZIO
+===================================== */
+
+.pedidos-vazio {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+/* =====================================
+   CARTÃO DO PEDIDO
+===================================== */
+
+.pedido-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   TOPO DO PEDIDO
+===================================== */
+
+.pedido-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.pedido-topo h3 {
+    color: #b83d36;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.pedido-codigo {
+    color: #666;
+    font-size: 13px;
+}
+
+.pedido-codigo strong {
+    color: #333;
+}
+
+/* =====================================
+   STATUS DOS PEDIDOS
+===================================== */
+
+.pedido-status {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Aguardando pagamento */
+
+.status-aguardando_pagamento {
+    background: #fff0d9;
+    color: #a66b16;
+}
+
+/* Recebido */
+
+.status-recebido {
+    background: #e5efff;
+    color: #3565a5;
+}
+
+/* Em preparação */
+
+.status-em_preparacao {
+    background: #fff0e4;
+    color: #a45b28;
+}
+
+/* Pronto para retirada */
+
+.status-pronto_retirada {
+    background: #f0e7ff;
+    color: #7046a5;
+}
+
+/* Entregue */
+
+.status-entregue {
+    background: #e7f5eb;
+    color: #287a42;
+}
+
+/* Cancelado */
+
+.status-cancelado {
+    background: #fde9e7;
+    color: #b83d36;
+}
+
+/* =====================================
+   INFORMAÇÕES DO CLIENTE
+===================================== */
+
+.pedido-cliente {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.pedido-cliente h4,
+.pedido-itens h4,
+.pedido-observacao h4 {
+    color: #b83d36;
+    font-size: 15px;
+    margin-bottom: 13px;
+}
+
+.pedido-cliente p {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.pedido-cliente strong {
+    color: #333;
+}
+
+/* =====================================
+   PRODUTOS DO PEDIDO
+===================================== */
+
+.pedido-itens {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.pedido-tabela {
+    width: 100%;
+    min-width: 550px;
+    border-collapse: collapse;
+}
+
+.pedido-tabela th,
+.pedido-tabela td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #eee8e2;
+    font-size: 13px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.pedido-tabela th {
+    background: #fff9f2;
+    color: #b83d36;
+    font-weight: bold;
+}
+
+.pedido-tabela td {
+    color: #444;
+}
+
+/* =====================================
+   OBSERVAÇÕES
+===================================== */
+
+.pedido-observacao {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.pedido-observacao p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   VALORES DO PEDIDO
+===================================== */
+
+.pedido-valores {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.pedido-valores p {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    width: 240px;
+    color: #666;
+    font-size: 13px;
+}
+
+.pedido-valores strong {
+    color: #333;
+}
+
+.pedido-valores .pedido-total {
+    padding-top: 12px;
+    border-top: 1px solid #eee8e2;
+    color: #b83d36;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.pedido-valores .pedido-total strong {
+    color: #b83d36;
+}
+
+/* =====================================
+   ATUALIZAÇÃO DE STATUS
+===================================== */
+
+.pedido-atualizacao {
+    padding-top: 20px;
+}
+
+.pedido-atualizacao form {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.pedido-atualizacao label {
+    width: 100%;
+    color: #444;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.pedido-atualizacao select {
+    flex: 1;
+    min-width: 200px;
+    min-height: 43px;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: #fff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.pedido-atualizacao select:focus {
+    border-color: #cf3f37;
+    box-shadow: 0 0 0 3px rgba(207, 63, 55, .1);
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .pedidos-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .pedidos-filtros {
+        padding: 20px;
+    }
+
+    .pedido-card {
+        padding: 20px;
+    }
+
+    .pedido-topo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pedido-atualizacao form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pedido-atualizacao select {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .pedidos-container {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .pedidos-cabecalho h1 {
+        font-size: 22px;
+    }
+
+    .pedidos-cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pedidos-filtros {
+        padding: 17px;
+    }
+
+    .pedidos-filtros form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pedidos-filtros select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .pedidos-filtros .pedidos-botao {
+        width: 100%;
+    }
+
+    .pedido-card {
+        padding: 17px;
+    }
+
+    .pedido-topo h3 {
+        font-size: 17px;
+    }
+
+    .pedido-status {
+        max-width: 100%;
+    }
+
+    .pedido-valores p {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .pedido-atualizacao .pedidos-botao {
+        width: 100%;
+    }
+}

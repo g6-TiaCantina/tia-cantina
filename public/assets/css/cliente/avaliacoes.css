@@ -1,0 +1,177 @@
+.pagina-avaliacoes {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.avaliacoes-cabecalho {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.avaliacoes-cabecalho h1 {
+    color: #a52b25;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.avaliacoes-cabecalho p {
+    color: #444;
+    font-size: 15px;
+}
+
+.avaliacao-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.avaliacao-card h2 {
+    color: #a52b25;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.avaliacao-card > p {
+    color: #666666;
+    margin-bottom: 16px;
+}
+
+.avaliacao-card > p strong {
+    color: #333333;
+}
+
+.campo-avaliacao {
+    margin-bottom: 12px;
+}
+
+.campo-avaliacao > label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.estrelas {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.estrelas input {
+    display: none;
+}
+
+.estrelas label {
+    font-size: 42px;
+    color: #cccccc;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.estrelas label:hover,
+.estrelas label:hover ~ label,
+.estrelas input:checked ~ label {
+    color: #f5b82e;
+}
+
+.campo-avaliacao textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 14px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    resize: vertical;
+    outline: none;
+}
+
+.campo-avaliacao textarea:focus {
+    border-color: #b83d36;
+}
+
+.campo-avaliacao small {
+    display: block;
+    margin-top: 7px;
+    color: #777777;
+}
+
+.botao-enviar-avaliacao {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 18px;
+    background-color: #b83d36;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-enviar-avaliacao:hover {
+    background-color: #cf3f37;
+}
+
+.mensagem-sucesso,
+.mensagem-erro,
+.mensagem-avaliacao {
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.mensagem-sucesso {
+    background-color: #e5f5e8;
+    color: #256b35;
+}
+
+.mensagem-erro {
+    background-color: #fde8e7;
+    color: #a52b25;
+}
+
+.mensagem-avaliacao {
+    background-color: #fff2dc;
+    color: #805b20;
+}
+
+.voltar-pedidos {
+    margin-top: 25px;
+}
+
+.voltar-pedidos a {
+    color: #b83d36;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.voltar-pedidos a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .pagina-avaliacoes {
+        padding: 30px 15px;
+    }
+
+    .avaliacoes-cabecalho h1 {
+        font-size: 25px;
+    }
+
+    .avaliacao-card {
+        padding: 25px 20px;
+    }
+
+    .estrelas label {
+        font-size: 36px;
+    }
+}

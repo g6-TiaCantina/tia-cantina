@@ -1,0 +1,328 @@
+.cabecalho-preparacao {
+    background: #ffffff;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
+}
+
+.cabecalho-preparacao-texto {
+    flex: 1;
+    
+}
+
+.cabecalho-preparacao h1 {
+    color: #b83d36;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.cabecalho-preparacao p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   CONTEÚDO
+===================================== */
+
+.conteudo-preparacao {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+}
+
+/* =====================================
+   TÍTULO DOS PEDIDOS
+===================================== */
+
+.titulo-pedidos-preparacao {
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+/* =====================================
+   LISTAGEM
+===================================== */
+
+.lista-preparacao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* =====================================
+   CARTÕES
+===================================== */
+
+.pedido-card {
+    background: #fff;
+    padding: 25px;
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: .25s;
+}
+
+.pedido-card:hover {
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.07);
+}
+
+/* =====================================
+   IDENTIFICAÇÃO DOS STATUS
+===================================== */
+
+.pedido-recebido {
+    border-left: 5px solid #3565a5;
+}
+
+.pedido-em-preparacao {
+    border-left: 5px solid #a45b28;
+}
+
+.pedido-pronto-retirada {
+    border-left: 5px solid #7046a5;
+}
+
+/* =====================================
+   TÍTULO DO CARTÃO
+===================================== */
+
+.pedido-card h3 {
+    color: #b83d36;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+/* =====================================
+   INFORMAÇÕES
+===================================== */
+
+.informacoes-pedido-preparacao {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.informacoes-pedido-preparacao p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+}
+
+.informacoes-pedido-preparacao strong {
+    color: #333;
+}
+
+/* =====================================
+   STATUS
+===================================== */
+
+.status-preparacao {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    padding: 9px 14px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* RECEBIDO */
+
+.pedido-recebido .status-preparacao {
+    background: #e5efff;
+    color: #3565a5;
+}
+
+/* EM PREPARAÇÃO */
+
+.pedido-em-preparacao .status-preparacao {
+    background: #fff0e4;
+    color: #a45b28;
+}
+
+/* PRONTO PARA RETIRADA */
+
+.pedido-pronto-retirada .status-preparacao {
+    background: #f0e7ff;
+    color: #7046a5;
+}
+
+/* =====================================
+   PRODUTOS
+===================================== */
+
+.produtos-pedido-preparacao {
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   PEDIDOS VAZIOS
+===================================== */
+
+.mensagem-vazia-preparacao {
+    background: #fff;
+    padding: 30px;
+
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+
+    text-align: center;
+}
+
+.mensagem-vazia-preparacao p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 700px) {
+
+    .cabecalho-preparacao {
+        padding: 25px;
+    }
+
+    .cabecalho-preparacao h1 {
+        font-size: 24px;
+    }
+
+    .titulo-pedidos-preparacao {
+        font-size: 18px;
+    }
+
+    .pedido-card {
+        padding: 22px;
+    }
+
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 450px) {
+
+    .cabecalho-preparacao {
+        width: 100%;
+        margin: 0 0 25px;
+        padding: 25px 4%;
+        flex-direction: column;
+        align-items: stretch;
+        border-radius: 0;
+}
+
+    .cabecalho-preparacao h1 {
+        font-size: 22px;
+    }
+
+    .cabecalho-preparacao p {
+        font-size: 13px;
+    }
+
+    .botao-voltar-preparacao {
+        width: 100%;
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .conteudo-preparacao {
+        width: 92%;
+    }
+
+    .titulo-pedidos-preparacao {
+        font-size: 17px;
+        margin-bottom: 18px;
+    }
+
+    .pedido-card {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .pedido-card h3 {
+        font-size: 16px;
+        margin-bottom: 16px;
+        padding-bottom: 14px;
+    }
+
+    .informacoes-pedido-preparacao p {
+        font-size: 13px;
+    }
+
+    .status-preparacao {
+        font-size: 11px;
+        padding: 8px 12px;
+    }
+
+}
+
+/* =====================================
+   AJUSTE DO CABEÇALHO NO CELULAR
+===================================== */
+
+@media (max-width: 450px) {
+
+    .cabecalho-preparacao {
+        width: 100%;
+        margin: 0;
+        padding: 15px 4%;
+
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+
+        border-radius: 0;
+    }
+
+    .cabecalho-preparacao-texto {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .cabecalho-preparacao h1 {
+        font-size: 21px;
+        margin-bottom: 5px;
+    }
+
+    .cabecalho-preparacao p {
+        font-size: 12px;
+    }
+
+    .cabecalho-preparacao .botao-sair,
+    .cabecalho-preparacao .botao-voltar-preparacao,
+    .cabecalho-preparacao .botao-voltar-padrao {
+        width: auto;
+        flex-shrink: 0;
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .conteudo-preparacao {
+        width: 92%;
+        margin: 0 auto 25px;
+    }
+
+    .titulo-pedidos-preparacao {
+        margin-top: 20px;
+    }
+
+}

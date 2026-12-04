@@ -1,0 +1,321 @@
+.admin-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+.admin-card h2 {
+    color: #cf3f37;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   FORMULÁRIO
+===================================== */
+
+.admin-card form {
+    display: block;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: #444;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: #ffffff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #cf3f37;
+    box-shadow: 0 0 0 3px rgba(207, 63, 55, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group small {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.imagem-atual {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* =====================================
+   BOTÕES DO FORMULÁRIO
+===================================== */
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn-principal,
+.btn-voltar,
+.btn-editar,
+.btn-status {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-principal {
+    background: #cf3f37;
+    color: #ffffff;
+}
+
+.btn-principal:hover {
+    background: #b83d36;
+}
+
+/* =====================================
+   TABELA DE PRODUTOS
+===================================== */
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabela-admin {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.tabela-admin th,
+.tabela-admin td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #eee8e2;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.tabela-admin th {
+    background: #fff9f2;
+    color: #b83d36;
+    font-weight: bold;
+    text-align: left;
+}
+
+.tabela-admin td {
+    color: #444;
+    text-align: left;
+}
+
+/* =====================================
+   IDENTIFICAÇÃO DO PRODUTO
+===================================== */
+
+.produto-identificacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.produto-identificacao img {
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
+    object-fit: cover;
+}
+
+/* =====================================
+   STATUS DOS PRODUTOS
+===================================== */
+
+.status {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.ativo {
+    background: #e7f5eb;
+    color: #287a42;
+}
+
+.status.inativo {
+    background: #fde9e7;
+    color: #b83d36;
+}
+
+/* =====================================
+   COLUNA AÇÕES
+===================================== */
+
+/* Centraliza o título da coluna */
+
+.tabela-admin th:last-child {
+    text-align: center;
+}
+
+/* Centraliza os botões na célula */
+
+.tabela-admin td:last-child {
+    text-align: center;
+}
+
+.acoes-produto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+}
+
+/* Formulário do botão de status */
+
+.acoes-produto form {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+/* Botão editar */
+
+.btn-editar {
+    background: #fce5df;
+    color: #b83d36;
+    min-width: 85px;
+}
+
+.btn-editar:hover {
+    background: #f5d4cb;
+}
+
+/* Botão ativar/desativar */
+
+.btn-status {
+    background: #fff0e4;
+    color: #a45b28;
+    min-width: 100px;
+}
+
+.btn-status:hover {
+    background: #f8dfc9;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .admin-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .admin-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-card {
+        padding: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-full {
+        grid-column: auto;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .admin-container {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .admin-header h1 {
+        font-size: 22px;
+    }
+
+    .admin-card {
+        padding: 17px;
+    }
+
+    .admin-card h2 {
+        font-size: 18px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions a,
+    .form-actions button {
+        width: 100%;
+    }
+
+}

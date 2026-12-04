@@ -1,0 +1,390 @@
+.pagina-pedidos {
+    width: 88%;
+    max-width: 1200px;
+    min-height: 100vh;
+    margin: 35px auto;
+    padding: 10px 0 50px;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =====================================
+   CABEÇALHO DA PÁGINA
+===================================== */
+
+.pedidos-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.icone-cabecalho {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fce5df;
+    color: #b83d36;
+    border-radius: 15px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.pedidos-cabecalho h1 {
+    color: #333333;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.pedidos-cabecalho p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   LISTA DE PEDIDOS
+===================================== */
+
+.lista-pedidos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* =====================================
+   CARTÃO DO PEDIDO
+===================================== */
+
+.pedido-card {
+    width: 100%;
+    padding: 26px;
+    background: #ffffff;
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pedido-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================================
+   TOPO DO CARTÃO
+===================================== */
+
+.pedido-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.pedido-topo h2 {
+    color: #b83d36;
+    font-size: 21px;
+}
+
+/* =====================================
+   STATUS DOS PEDIDOS
+===================================== */
+
+.pedido-status {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-pendente {
+    background: #fff0d5;
+    color: #946000;
+}
+
+.status-recebido {
+    background: #e5efff;
+    color: #285c9e;
+}
+
+.status-preparacao {
+    background: #fce8d8;
+    color: #a45119;
+}
+
+.status-pronto {
+    background: #e5f3e8;
+    color: #28753d;
+}
+
+.status-entregue {
+    background: #dff4e5;
+    color: #267342;
+}
+
+.status-cancelado {
+    background: #fde5e5;
+    color: #a52f2f;
+}
+
+.status-padrao {
+    background: #eeeeee;
+    color: #555555;
+}
+
+/* =====================================
+   INFORMAÇÕES DO PEDIDO
+===================================== */
+
+.pedido-informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.pedido-informacoes p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.pedido-informacoes span {
+    margin-right: 5px;
+}
+
+.pedido-informacoes strong {
+    color: #333333;
+}
+
+.pedido-total {
+    color: #b83d36 !important;
+    font-size: 18px !important;
+    font-weight: bold;
+}
+
+/* =====================================
+   AÇÕES DO PEDIDO
+===================================== */
+
+.pedido-acoes {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid #f0e5df;
+}
+
+/* BOTÃO DETALHES */
+
+.botao-detalhes {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #cf3f37;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.botao-detalhes:hover {
+    background: #b83d36;
+}
+
+/* BOTÃO AVALIAR */
+
+.botao-avaliar {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #ffffff;
+    border: 1px solid #b83d36;
+    color: #b83d36;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.botao-avaliar:hover {
+    background: #fce5df;
+}
+
+/* =====================================
+   NENHUM PEDIDO
+===================================== */
+
+.estado-vazio {
+    padding: 45px 25px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.estado-vazio h2 {
+    margin-bottom: 12px;
+    color: #b83d36;
+    font-size: 22px;
+}
+
+.estado-vazio p {
+    margin-bottom: 22px;
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.botao-pedidos {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #cf3f37;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-pedidos:hover {
+    background: #b83d36;
+}
+
+/* =====================================
+   VOLTAR AO INÍCIO
+===================================== */
+
+.voltar-inicio {
+    margin-top: 30px;
+}
+
+.voltar-inicio a {
+    color: #b83d36;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.voltar-inicio a:hover {
+    color: #cf3f37;
+    text-decoration: underline;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .pagina-pedidos {
+        width: 92%;
+        margin-top: 25px;
+        padding-top: 5px;
+    }
+
+    .pedidos-cabecalho {
+        padding: 24px;
+    }
+
+    .pedidos-cabecalho h1 {
+        font-size: 24px;
+    }
+
+    .pedido-card {
+        padding: 22px;
+    }
+
+    .pedido-topo {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pedido-topo h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .pagina-pedidos {
+        width: 92%;
+        margin-top: 20px;
+    }
+
+    .pedidos-cabecalho {
+        padding: 20px;
+        gap: 13px;
+        border-radius: 15px;
+    }
+
+    .icone-cabecalho {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 24px;
+    }
+
+    .pedidos-cabecalho h1 {
+        font-size: 21px;
+    }
+
+    .pedidos-cabecalho p {
+        font-size: 13px;
+    }
+
+    .pedido-card {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .pedido-informacoes p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+
+    .pedido-acoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botao-detalhes,
+    .botao-avaliar {
+        display: block;
+        width: 100%;
+    }
+
+    .estado-vazio {
+        padding: 30px 18px;
+    }
+
+    .botao-pedidos {
+        width: 100%;
+        text-align: center;
+    }
+
+    input,
+    button,
+    select,
+    textarea {
+        font-family: Arial, sans-serif;
+    }
+}

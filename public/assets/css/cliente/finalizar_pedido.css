@@ -1,0 +1,386 @@
+.cabecalho {
+    background-color: #ffffff;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    color: #b83d36;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cabecalho nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.cabecalho nav a {
+    color: #444444;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.cabecalho nav a:hover {
+    color: #cf3f37;
+}
+
+.cabecalho nav .sair {
+    color: #b83d36;
+}
+
+/* CONTEÚDO */
+
+.conteudo {
+    width: 88%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* APRESENTAÇÃO */
+
+.boas-vindas {
+    background-color: #fce5df;
+    padding: 35px;
+    border-radius: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.boas-vindas h1 {
+    color: #b83d36;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.boas-vindas p {
+    font-size: 16px;
+    color: #444444;
+}
+
+/* ÁREA DE FINALIZAÇÃO */
+
+.area-finalizacao {
+    display: grid;
+    grid-template-columns: 1.6fr 0.9fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.coluna-finalizacao {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* CARTÕES */
+
+.cartao-finalizacao,
+.resumo-pedido {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.cartao-finalizacao h2,
+.resumo-pedido h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.descricao-secao {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+/* DADOS DO CLIENTE */
+
+.dados-cliente {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.campo-dado {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-dado label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo-dado input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dddddd;
+    border-radius: 9px;
+    background-color: #fafafa;
+    color: #555555;
+    font-size: 14px;
+}
+
+.aviso-dados {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #888888;
+}
+
+/* FORMAS DE PAGAMENTO */
+
+.opcoes-pagamento {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.opcao-pagamento {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.opcao-pagamento:hover {
+    border-color: #cf3f37;
+    background-color: #fff9f7;
+}
+
+.opcao-pagamento input {
+    accent-color: #b83d36;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+.icone-pagamento {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background-color: #fce5df;
+    color: #b83d36;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.texto-pagamento {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.texto-pagamento strong {
+    font-size: 15px;
+}
+
+.texto-pagamento small {
+    color: #777777;
+    font-size: 12px;
+}
+
+/* AVISO DE SIMULAÇÃO */
+
+.aviso-simulacao {
+    background-color: #fff7e8;
+    border: 1px solid #f0d9a8;
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 22px;
+}
+
+.aviso-simulacao strong {
+    color: #8a6425;
+    font-size: 14px;
+}
+
+.aviso-simulacao p {
+    color: #725d3c;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+/* BOTÃO DE CONFIRMAÇÃO */
+
+.botao-confirmar {
+    width: 100%;
+    border: none;
+    border-radius: 30px;
+    padding: 15px;
+    margin-top: 22px;
+    background-color: #b83d36;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-confirmar:hover {
+    background-color: #96312c;
+}
+
+/* RESUMO DO PEDIDO */
+
+.resumo-pedido {
+    position: sticky;
+    top: 20px;
+}
+
+.resumo-pedido h2 {
+    margin-bottom: 22px;
+}
+
+.produto-resumo {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.informacoes-resumo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.informacoes-resumo strong {
+    font-size: 14px;
+}
+
+.informacoes-resumo span {
+    font-size: 12px;
+    color: #777777;
+}
+
+.valor-produto {
+    color: #b83d36;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.linha-resumo {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    font-size: 13px;
+    color: #666666;
+}
+
+.linha-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    padding-top: 20px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.linha-total strong {
+    color: #b83d36;
+    font-size: 23px;
+}
+
+/* BOTÃO VOLTAR */
+
+.botao-voltar {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #b83d36;
+    border: 1px solid #b83d36;
+    border-radius: 30px;
+    padding: 13px;
+    margin-top: 22px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.botao-voltar:hover {
+    background-color: #fff1ed;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777777;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+
+    .area-finalizacao {
+        grid-template-columns: 1fr;
+    }
+
+    .resumo-pedido {
+        position: static;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .cabecalho nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .conteudo {
+        width: 92%;
+        margin: 22px auto;
+    }
+
+    .boas-vindas {
+        padding: 25px 20px;
+    }
+
+    .boas-vindas h1 {
+        font-size: 25px;
+    }
+
+    .cartao-finalizacao,
+    .resumo-pedido {
+        padding: 20px;
+    }
+
+    .dados-cliente {
+        grid-template-columns: 1fr;
+    }
+
+    .linha-total strong {
+        font-size: 20px;
+    }
+
+}

@@ -1,0 +1,345 @@
+.admin-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+}
+
+.admin-card h2 {
+    color: #cf3f37;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   FORMULÁRIO DE CATEGORIA
+===================================== */
+
+.admin-card form {
+    display: block;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-group label {
+    color: #444;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    min-height: 43px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: #fff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+.form-group input:focus {
+    border-color: #cf3f37;
+    box-shadow: 0 0 0 3px rgba(207, 63, 55, .1);
+}
+
+/* =====================================
+   BOTÕES DO FORMULÁRIO
+===================================== */
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn-principal,
+.btn-editar,
+.btn-status,
+.btn-excluir {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: .3s;
+}
+
+/* BOTÃO PRINCIPAL */
+
+.btn-principal {
+    background: #cf3f37;
+    color: #fff;
+}
+
+.btn-principal:hover {
+    background: #b83d36;
+}
+
+/* =====================================
+   PESQUISA DE CATEGORIAS
+===================================== */
+
+.form-pesquisa {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.campo-pesquisa {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+}
+
+.campo-pesquisa label {
+    color: #444;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo-pesquisa input {
+    width: 100%;
+    min-height: 43px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: #fff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+.campo-pesquisa input:focus {
+    border-color: #cf3f37;
+    box-shadow: 0 0 0 3px rgba(207, 63, 55, .1);
+}
+
+.acoes-pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+/* =====================================
+   TABELA DE CATEGORIAS
+===================================== */
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabela-admin {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.tabela-admin th,
+.tabela-admin td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #eee8e2;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.tabela-admin th {
+    background: #fff9f2;
+    color: #b83d36;
+    font-weight: bold;
+    text-align: left;
+}
+
+.tabela-admin td {
+    color: #444;
+    text-align: left;
+}
+
+/* =====================================
+   STATUS DAS CATEGORIAS
+===================================== */
+
+.status {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status.ativo {
+    background: #e7f5eb;
+    color: #287a42;
+}
+
+.status.inativo {
+    background: #fde9e7;
+    color: #b83d36;
+}
+
+/* =====================================
+   COLUNA DE AÇÕES
+===================================== */
+
+.tabela-admin th:last-child,
+.tabela-admin td:last-child {
+    text-align: center;
+}
+
+.acoes-produto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+}
+
+.acoes-produto form {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+/* BOTÃO EDITAR */
+
+.btn-editar {
+    min-width: 85px;
+    background: #fce5df;
+    color: #b83d36;
+}
+
+.btn-editar:hover {
+    background: #f5d4cb;
+}
+
+/* BOTÃO ATIVAR/DESATIVAR */
+
+.btn-status {
+    min-width: 100px;
+    background: #fff0e4;
+    color: #a45b28;
+}
+
+.btn-status:hover {
+    background: #f8dfc9;
+}
+
+/* BOTÃO EXCLUIR */
+
+.btn-excluir {
+    min-width: 85px;
+    background: #fde9e7;
+    color: #b83d36;
+}
+
+.btn-excluir:hover {
+    background: #f5d0cc;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .admin-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .admin-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-card {
+        padding: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .form-pesquisa {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .acoes-pesquisa {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .admin-container {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .admin-header h1 {
+        font-size: 22px;
+    }
+
+    .admin-card {
+        padding: 17px;
+    }
+
+    .admin-card h2 {
+        font-size: 18px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions a,
+    .form-actions button {
+        width: 100%;
+    }
+
+    .acoes-pesquisa {
+        flex-direction: column;
+    }
+
+    .acoes-pesquisa button,
+    .acoes-pesquisa a {
+        width: 100%;
+    }
+}

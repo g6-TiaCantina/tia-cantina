@@ -1,0 +1,281 @@
+.pagina-perfil {
+    width: 88%;
+    max-width: 900px;
+    min-height: 100vh;
+    margin: 35px auto;
+    padding: 10px 0 50px;
+    color: #333333;
+    font-family: Arial, sans-serif;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.perfil-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #f0e5df;
+    border-radius: 18px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.perfil-icone {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fce5df;
+    color: #b83d36;
+    border-radius: 15px;
+    font-size: 27px;
+}
+
+.perfil-cabecalho h1 {
+    margin-bottom: 8px;
+    color: #333333;
+    font-size: 28px;
+}
+
+.perfil-cabecalho p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   CARTÕES DO PERFIL
+===================================== */
+
+.perfil-card {
+    padding: 28px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s;
+}
+
+.perfil-card:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================================
+   TÍTULOS DOS CARTÕES
+===================================== */
+
+.perfil-card-titulo {
+    margin-bottom: 25px;
+}
+
+.perfil-card-titulo h2 {
+    margin-bottom: 8px;
+    color: #a52f2f;
+    font-size: 22px;
+}
+
+.perfil-card-titulo p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   CAMPOS DO FORMULÁRIO
+===================================== */
+
+.campo-perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.campo-perfil label {
+    color: #444444;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo-perfil input {
+    width: 100%;
+    padding: 13px 15px;
+    background: #fffdfb;
+    border: 1px solid #d9ceca;
+    border-radius: 25px;
+    outline: none;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.campo-perfil input:focus {
+    border-color: #b83d36;
+    box-shadow: 0 0 0 3px rgba(184, 61, 54, 0.12);
+}
+
+.campo-perfil input::placeholder {
+    color: #aaaaaa;
+}
+
+.campo-perfil small {
+    color: #777777;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* =====================================
+   BOTÃO SALVAR
+===================================== */
+
+.botao-salvar {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #cf3f37;
+    border: none;
+    border-radius: 30px;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.botao-salvar:hover {
+    background: #b83d36;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   MENSAGENS
+===================================== */
+
+.mensagem {
+    padding: 15px 18px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mensagem.sucesso {
+    background: #e5f3e8;
+    border: 1px solid #cce5d2;
+    color: #28753d;
+}
+
+.mensagem.erro {
+    background: #fde5e5;
+    border: 1px solid #f3cccc;
+    color: #a52f2f;
+}
+
+/* =====================================
+   VOLTAR AO INÍCIO
+===================================== */
+
+.perfil-voltar {
+    margin-top: 30px;
+}
+
+.perfil-voltar a {
+    color: #b83d36;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.perfil-voltar a:hover {
+    color: #cf3f37;
+    text-decoration: underline;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .pagina-perfil {
+        width: 92%;
+        margin-top: 25px;
+        padding-top: 5px;
+    }
+
+    .perfil-cabecalho {
+        padding: 24px;
+    }
+
+    .perfil-cabecalho h1 {
+        font-size: 24px;
+    }
+
+    .perfil-card {
+        padding: 23px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .pagina-perfil {
+        width: 92%;
+        margin-top: 20px;
+    }
+
+    .perfil-cabecalho {
+        padding: 20px;
+        gap: 12px;
+        border-radius: 15px;
+    }
+
+    .perfil-icone {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 23px;
+    }
+
+    .perfil-cabecalho h1 {
+        font-size: 21px;
+    }
+
+    .perfil-cabecalho p {
+        font-size: 13px;
+    }
+
+    .perfil-card {
+        padding: 20px 17px;
+        border-radius: 14px;
+    }
+
+    .perfil-card-titulo h2 {
+        font-size: 20px;
+    }
+
+    .campo-perfil input {
+        font-size: 14px;
+    }
+
+    .botao-salvar {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    input,
+    button,
+    select,
+    textarea {
+        font-family: Arial, sans-serif;
+    }
+}

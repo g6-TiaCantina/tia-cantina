@@ -1,0 +1,230 @@
+.mensagem-sucesso,
+.mensagem-erro {
+    padding: 16px 20px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mensagem-sucesso {
+    background: #e5f3e8;
+    color: #28753d;
+    border: 1px solid #cce5d2;
+}
+
+.mensagem-erro {
+    background: #fde5e5;
+    color: #a52f2f;
+    border: 1px solid #f3cccc;
+}
+
+/* =====================================
+   SEÇÕES DE AVALIAÇÕES
+===================================== */
+
+.secao-avaliacoes {
+    margin-top: 40px;
+}
+
+.secao-avaliacoes h2 {
+    color: #444;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   LISTA DE AVALIAÇÕES
+===================================== */
+
+.lista-avaliacoes-admin {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* =====================================
+   CARTÕES
+===================================== */
+
+.card-avaliacao-admin {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #f0e5df;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-avaliacao-admin:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.09);
+}
+
+.card-avaliacao-admin h3 {
+    color: #333;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+/* =====================================
+   ESTRELAS E COMENTÁRIOS
+===================================== */
+
+.estrelas-admin {
+    color: #e5a12a;
+    font-size: 21px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.comentario-admin {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.data-admin {
+    display: block;
+    color: #999;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   STATUS DAS AVALIAÇÕES
+===================================== */
+
+.status-pendente,
+.status-aprovada,
+.status-rejeitada {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.status-pendente {
+    background: #fff0d5;
+    color: #946000;
+}
+
+.status-aprovada {
+    background: #e5f3e8;
+    color: #28753d;
+}
+
+.status-rejeitada {
+    background: #fde5e5;
+    color: #a52f2f;
+}
+
+/* =====================================
+   BOTÕES DE AÇÃO
+===================================== */
+
+.acoes-avaliacao {
+    margin-top: 20px;
+}
+
+.acoes-avaliacao form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.botao-aprovar,
+.botao-rejeitar {
+    flex: 1;
+    min-width: 100px;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-aprovar {
+    background: #39834d;
+}
+
+.botao-aprovar:hover {
+    background: #28683a;
+}
+
+.botao-rejeitar {
+    background: #cf3f37;
+}
+
+.botao-rejeitar:hover {
+    background: #b83d36;
+}
+
+/* =====================================
+   SEM AVALIAÇÕES
+===================================== */
+
+.sem-avaliacoes {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    color: #777;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .cabecalho {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .boas-vindas {
+        padding: 25px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 22px;
+    }
+
+    .lista-avaliacoes-admin {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 450px) {
+
+    .lista-avaliacoes-admin {
+        grid-template-columns: 1fr;
+    }
+
+    .card-avaliacao-admin {
+        padding: 18px;
+    }
+
+    .acoes-avaliacao form {
+        flex-direction: column;
+    }
+
+    .botao-aprovar,
+    .botao-rejeitar {
+        width: 100%;
+    }
+
+}

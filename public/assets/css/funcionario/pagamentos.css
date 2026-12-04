@@ -1,0 +1,475 @@
+.cabecalho-pagamentos {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 4%;
+    background: #fff;
+    border-bottom: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.cabecalho-pagamentos-texto {
+    flex: 1;
+}
+
+.cabecalho-pagamentos h1 {
+    color: #b83d36;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.cabecalho-pagamentos p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* =====================================
+   CONTEÚDO PRINCIPAL
+===================================== */
+
+.conteudo-pagamentos {
+    width: 92%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* =====================================
+   TÍTULO DA LISTAGEM
+===================================== */
+
+.titulo-listagem-pagamentos {
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   LISTA DE PAGAMENTOS
+===================================== */
+
+.lista-pagamentos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* =====================================
+   CARD DO PAGAMENTO
+===================================== */
+
+.pagamento-card {
+    background: #fff;
+    border: 1px solid #f0e5df;
+    border-left: 5px solid #b83d36;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+    transition: .3s;
+}
+
+.pagamento-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+}
+
+.pagamento-card h3 {
+    color: #b83d36;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   INFORMAÇÕES DO PAGAMENTO
+===================================== */
+
+.informacoes-pagamento {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.informacoes-pagamento p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.informacoes-pagamento strong {
+    color: #333;
+}
+
+/* =====================================
+   STATUS DO PAGAMENTO
+===================================== */
+
+.status-pagamento {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.status-pagamento span {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* PENDENTE */
+
+.status-pendente {
+    background: #fff1d6;
+    color: #9a6700;
+}
+
+/* CONFIRMADO */
+
+.status-confirmado {
+    background: #dff5e5;
+    color: #237a3b;
+}
+
+/* RECUSADO */
+
+.status-recusado {
+    background: #fde2e2;
+    color: #a52b2b;
+}
+
+/* CANCELADO */
+
+.status-cancelado {
+    background: #eee;
+    color: #555;
+}
+
+/* REEMBOLSADO */
+
+.status-reembolsado {
+    background: #e8e2f8;
+    color: #6845a0;
+}
+
+/* =====================================
+   MENSAGEM VAZIA
+===================================== */
+
+.mensagem-vazia-pagamentos {
+    background: #fff;
+    border: 1px solid #f0e5df;
+    border-radius: 16px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.mensagem-vazia-pagamentos p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* =====================================
+   RESPONSIVIDADE - TABLET
+===================================== */
+
+@media (max-width: 700px) {
+
+    .cabecalho-pagamentos {
+        padding: 22px 4%;
+    }
+
+    .cabecalho-pagamentos h1 {
+        font-size: 23px;
+    }
+
+    .pagamento-card {
+        padding: 22px;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVIDADE - CELULAR
+===================================== */
+
+@media (max-width: 450px) {
+
+    .cabecalho-pagamentos {
+        padding: 20px 4%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .cabecalho-pagamentos h1 {
+        font-size: 21px;
+    }
+
+    .cabecalho-pagamentos p {
+        font-size: 12px;
+    }
+
+    .botao-voltar-pagamentos {
+        width: 100%;
+    }
+
+    .conteudo-pagamentos {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .titulo-listagem-pagamentos {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .pagamento-card {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .pagamento-card h3 {
+        font-size: 16px;
+        margin-bottom: 16px;
+    }
+
+    .informacoes-pagamento {
+        gap: 10px;
+    }
+
+    .informacoes-pagamento p {
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   BOTÃO CONFIRMAR PAGAMENTO
+===================================== */
+
+.form-confirmar-pagamento {
+    margin-top: 22px;
+}
+
+.botao-confirmar-pagamento {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #cf3f37;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.botao-confirmar-pagamento:hover {
+    background: #cf3f37;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(184, 61, 54, 0.18);
+}
+
+.botao-confirmar-pagamento:active {
+    transform: translateY(0);
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 450px) {
+
+    .form-confirmar-pagamento {
+        width: 100%;
+    }
+
+    .botao-confirmar-pagamento {
+        width: 100%;
+        padding: 13px 15px;
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   PESQUISA DE PAGAMENTOS
+===================================== */
+
+.form-pesquisa-pagamentos {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.campo-pesquisa-pagamentos {
+    flex: 1;
+    min-width: 220px;
+    padding: 12px 15px;
+    border: 1px solid #e5d8d1;
+    border-radius: 8px;
+    background: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: .3s;
+    border-radius: 25px;
+}
+
+.campo-pesquisa-pagamentos:focus {
+    border-color: #b83d36;
+    box-shadow: 0 0 0 3px rgba(184, 61, 54, 0.10);
+}
+
+.botao-pesquisar-pagamentos,
+.botao-limpar-pesquisa {
+    display: inline-block;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.botao-pesquisar-pagamentos {
+    background: #b83d36;
+    color: #fff;
+}
+
+.botao-pesquisar-pagamentos:hover {
+    background: #cf3f37;
+}
+
+.botao-limpar-pesquisa {
+    background:  #fce5df;
+    color: #b83d36;
+    border-radius: 25px;
+}
+
+.botao-limpar-pesquisa:hover {
+    background: #ddd;
+}
+
+/* =====================================
+   RESPONSIVIDADE DA PESQUISA
+===================================== */
+
+@media (max-width: 450px) {
+
+    .form-pesquisa-pagamentos {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .campo-pesquisa-pagamentos {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .botao-pesquisar-pagamentos,
+    .botao-limpar-pesquisa {
+        width: 100%;
+    }
+
+}
+
+/* =====================================
+   FILTRO DE STATUS
+===================================== */
+
+.filtro-status-pagamentos {
+    padding: 12px 15px;
+    border: 1px solid #e5d8d1;
+    border-radius: 25px;
+    background: #fff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    transition: .3s;
+}
+
+
+.filtro-status-pagamentos:focus {
+    border-radius: 25px;
+    border-color: #b83d36;
+    box-shadow: 0 0 0 3px rgba(184, 61, 54, 0.10);
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 450px) {
+
+    .filtro-status-pagamentos {
+        width: 100%;
+    }
+
+}
+
+/* =====================================
+   AJUSTE DO CABEÇALHO NO CELULAR
+===================================== */
+
+@media (max-width: 450px) {
+
+    .cabecalho-pagamentos {
+        width: 100%;
+        margin: 0;
+        padding: 15px 4%;
+
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 10px;
+
+        border-radius: 0;
+    }
+
+    .cabecalho-pagamentos-texto {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .cabecalho-pagamentos h1 {
+        font-size: 21px;
+        margin-bottom: 5px;
+    }
+
+    .cabecalho-pagamentos p {
+        font-size: 12px;
+    }
+
+    .cabecalho-pagamentos .botao-sair,
+    .cabecalho-pagamentos .botao-voltar-pagamentos,
+    .cabecalho-pagamentos .botao-voltar-padrao {
+        width: auto;
+        flex-shrink: 0;
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .conteudo-pagamentos {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+}

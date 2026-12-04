@@ -1,0 +1,371 @@
+.admin-container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 55px auto;
+}
+
+/* =====================================
+   ALINHAMENTO DOS TÍTULOS E SUBTÍTULOS
+===================================== */
+
+.admin-container .container .painel h2,
+.admin-container .container .painel > p {
+    margin-left: -10px;
+}
+
+/* =====================================
+   RESUMO DE VENDAS
+===================================== */
+
+.relatorios-resumo {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.relatorios-card {
+    min-width: 0;
+    background-color: #fff9f2;
+    border: 1px solid #f0d8cf;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+}
+
+.relatorios-card h3 {
+    color: #b83d36;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.relatorios-card p {
+    color: #333333;
+    font-size: 24px;
+    font-weight: bold;
+    overflow-wrap: break-word;
+}
+
+/* =====================================
+   FILTRO POR PERÍODO
+===================================== */
+
+.relatorios-filtro {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.relatorios-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.relatorios-campo label {
+    color: #333333;
+    font-weight: bold;
+}
+
+.relatorios-campo input {
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.relatorios-campo input:focus {
+    outline: none;
+    border-color: #b83d36;
+}
+
+/* BOTÃO CONSULTAR */
+
+.relatorios-botao-consultar {
+    padding: 11px 20px;
+    background-color: #b83d36;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.relatorios-botao-consultar:hover {
+    background-color: #cf3f37;
+}
+
+/* =====================================
+   GRÁFICO DE VENDAS POR DIA
+===================================== */
+
+.relatorios-grafico {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 25px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.grafico-vendas {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    min-width: max-content;
+    min-height: 300px;
+    padding: 30px 20px 20px;
+    border-bottom: 2px solid #f0d8cf;
+}
+
+.grafico-coluna {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    width: 80px;
+    min-width: 80px;
+    height: 240px;
+}
+
+.grafico-barra {
+    width: 100%;
+    max-width: 60px;
+    min-height: 8px;
+    background-color: #b83d36;
+    border-radius: 8px 8px 0 0;
+    transition: 0.3s;
+}
+
+.grafico-barra:hover {
+    background-color: #cf3f37;
+}
+
+.grafico-valor {
+    color: #333333;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    white-space: nowrap;
+}
+
+.grafico-data {
+    color: #666666;
+    font-size: 13px;
+    margin-top: 10px;
+    white-space: nowrap;
+}
+
+.grafico-vazio {
+    color: #666666;
+    padding: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+/* =====================================
+   PEDIDOS POR STATUS
+===================================== */
+
+.relatorios-status {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.relatorios-status-card {
+    min-width: 0;
+    background-color: #fff9f2;
+    border: 1px solid #f0d8cf;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+}
+
+.relatorios-status-card h3 {
+    color: #b83d36;
+    font-size: 16px;
+    margin-bottom: 15px;
+    overflow-wrap: break-word;
+}
+
+.relatorios-status-card p {
+    color: #333333;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.relatorios-status-card span {
+    display: block;
+    color: #666666;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* =====================================
+   PRODUTOS MAIS VENDIDOS
+===================================== */
+
+.relatorios-produtos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.relatorios-produto-card {
+    min-width: 0;
+    background-color: #fff9f2;
+    border: 1px solid #f0d8cf;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+}
+
+.relatorios-produto-card h3 {
+    color: #b83d36;
+    font-size: 16px;
+    margin-bottom: 15px;
+    overflow-wrap: break-word;
+}
+
+.relatorios-produto-quantidade {
+    color: #333333;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.relatorios-produto-valor {
+    display: block;
+    color: #666666;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* =====================================
+   TABLETS E TELAS MENORES
+===================================== */
+
+@media (max-width: 900px) {
+
+    .relatorios-resumo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .relatorios-status {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .relatorios-produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .relatorios-filtro {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .relatorios-campo {
+        width: 100%;
+    }
+
+    .relatorios-campo input {
+        width: 100%;
+    }
+
+    .relatorios-botao-consultar {
+        width: 100%;
+        min-height: 42px;
+    }
+
+    .relatorios-resumo {
+        gap: 12px;
+    }
+
+    .relatorios-status,
+    .relatorios-produtos {
+        gap: 12px;
+    }
+
+    .relatorios-card,
+    .relatorios-status-card,
+    .relatorios-produto-card {
+        padding: 18px;
+    }
+
+    .relatorios-card h3,
+    .relatorios-status-card h3,
+    .relatorios-produto-card h3 {
+        font-size: 14px;
+    }
+
+    .relatorios-card p {
+        font-size: 20px;
+    }
+
+    .relatorios-status-card p {
+        font-size: 24px;
+    }
+
+    .relatorios-produto-quantidade {
+        font-size: 16px;
+    }
+
+}
+
+/* =====================================
+   CELULARES ESTREITOS
+===================================== */
+
+@media (max-width: 400px) {
+
+    .relatorios-resumo,
+    .relatorios-status,
+    .relatorios-produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .relatorios-card,
+    .relatorios-status-card,
+    .relatorios-produto-card {
+        padding: 20px;
+    }
+
+    .relatorios-card p {
+        font-size: 22px;
+    }
+
+    .relatorios-status-card p {
+        font-size: 26px;
+    }
+
+}
+
+/* =====================================
+   CABEÇALHO RESPONSIVO
+===================================== */
+
+@media (max-width: 600px) {
+
+    .admin-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}

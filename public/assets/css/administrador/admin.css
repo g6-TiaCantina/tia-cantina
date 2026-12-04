@@ -1,0 +1,255 @@
+.cabecalho {
+    background: #ffffff;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* =====================================
+   LOGO DO CABEÇALHO ADMINISTRATIVO
+===================================== */
+
+.cabecalho-esquerdo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-imagem {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+}
+
+.identidade h1 {
+    color: #b83d36;
+    font-size: 25px;
+    margin-bottom: 4px;
+}
+
+.identidade p {
+    color: #444;
+    font-size: 14px;
+}
+
+@media (max-width: 450px) {
+
+    .logo-imagem {
+        width: 45px;
+        height: 45px;
+    }
+
+    .identidade h1 {
+        font-size: 21px;
+    }
+
+    .identidade p {
+        font-size: 12px;
+    }
+
+}
+
+.cabecalho h1 {
+    color: #b83d36;
+    font-size: 25px;
+}
+
+.cabecalho p {
+    color: #444;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* CONTEÚDO */
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0;
+}
+
+/* BOAS-VINDAS */
+
+.container > .boas-vindas {
+    background: #fce5df;
+    padding: 28px;
+    border-radius: 30px;
+    margin-bottom: 28px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.boas-vindas h2 {
+    color: #b83d36;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.boas-vindas p {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* GERENCIAMENTO */
+
+.container > .painel {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin-bottom: 40px;
+}
+
+.painel > h2 {
+    color: #444;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+/* CARDS */
+
+.painel .grade {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.painel .card {
+    background: #ffffff;
+    min-height: 125px;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #f0e5df;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.painel .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.09);
+}
+
+.painel .card h3 {
+    color: #b83d36;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.painel .card p {
+    color: #444;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ACESSIBILIDADE */
+
+.painel .card:focus-visible {
+    outline: 3px solid #cf3f37;
+    outline-offset: 4px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    .cabecalho {
+        padding: 20px 4%;
+    }
+
+    .cabecalho h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .container > .boas-vindas {
+        padding: 20px;
+        border-radius: 22px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 23px;
+    }
+
+    .painel .grade {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .painel .card {
+        padding: 16px;
+        min-height: 115px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .cabecalho {
+        padding: 18px 4%;
+    }
+
+    .cabecalho h1 {
+        font-size: 21px;
+    }
+
+    .container {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .container > .boas-vindas {
+        padding: 18px;
+    }
+
+    .boas-vindas h2 {
+        font-size: 20px;
+    }
+
+    .boas-vindas p {
+        font-size: 14px;
+    }
+
+    .painel > h2 {
+        font-size: 19px;
+    }
+
+    .painel .grade {
+        grid-template-columns: 1fr;
+    }
+
+    .painel .card {
+        min-height: 105px;
+        padding: 18px;
+    }
+
+    .painel .card h3 {
+        font-size: 17px;
+    }
+
+    .painel .card p {
+        font-size: 13px;
+    }
+
+}
+
+/* =====================================
+   CENTRALIZAÇÃO PADRÃO DAS TABELAS
+===================================== */
+
+table th,
+table td {
+    text-align: center !important;
+    vertical-align: middle !important;
+}
