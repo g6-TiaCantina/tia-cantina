@@ -1,6 +1,6 @@
 <?php
 
-require_once __DIR__ . '/../app/core/bootstrap.php';
+require_once __DIR__ . '/../app/core/Bootstrap.php';
 require_once __DIR__ . '/../app/models/Usuario.php';
 require_once __DIR__ . '/../app/services/CadastroService.php';
 
